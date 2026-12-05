@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Salomé López</title>
+  <link rel="stylesheet" href="syles.css">
+</head>
+<body>
+
+  <!-- ===== BARRA DE NAVEGACIÓN ===== -->
+  <header class="barra">
+    <div class="contenedor">
+      <a href="index.html" class="logo">S<span>L</span></a>
+
+      <ul class="menu">
+        <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="index.html#habilidades">Habilidades</a></li>
+        <li><a href="contacto.html" class="activo">Contacto</a></li>
+      </ul>
+
+      <a href="cv.pdf" download class="boton-cv">&#8681; CV</a>
+    </div>
+  </header>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="seccion">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Contacto</h2>
+
+      <div class="datos-contacto">
+        <p>Correo: salosanchez@ejemplo.com</p>
+        <p>Ciudad: Medellín, Colombia</p>
+        <p>Teléfono: 300 000 0000</p>
+      </div>
+
+      <!-- Formulario -->
+      <form class="formulario" action="#" method="post">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+        <label for="correo">Correo</label>
+        <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje" required></textarea>
+
+        <button type="submit" class="boton boton-lleno">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="pie">
+    <p>&copy; 2026 Salomé López | Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>

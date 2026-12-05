@@ -1,0 +1,333 @@
+/* ---------- COLORES ---------- */
+:root {
+  --fondo: #080c18;          /* color de fondo de la página */
+  --tarjeta: #0d1324;        /* fondo de las tarjetas */
+  --borde: #1c2540;          /* color de los bordes */
+  --texto: #ffffff;          /* texto principal */
+  --texto-suave: #9aa3b8;    /* texto gris */
+  --principal: #4f46e5;      /* color morado/azul de botones y resaltados */
+  --principal-claro: #6366f1;
+}
+
+/* ---------- BASE ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ---------- BARRA DE NAVEGACIÓN ---------- */
+.barra {
+  border-bottom: 1px solid var(--borde);
+  padding: 14px 0;
+}
+
+.barra .contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: var(--principal-claro);
+}
+
+.menu {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+}
+
+.menu a {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.menu a:hover,
+.menu a.activo {
+  color: var(--principal-claro);
+}
+
+.boton-cv {
+  background-color: var(--principal);
+  color: white;
+  padding: 9px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.boton-cv:hover {
+  background-color: var(--principal-claro);
+}
+
+/* ---------- SECCIÓN DE PRESENTACIÓN (hero) ---------- */
+.presentacion {
+  padding: 60px 0 40px;
+}
+
+.presentacion .contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.presentacion-texto {
+  max-width: 520px;
+}
+
+.presentacion h1 {
+  font-size: 54px;
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.presentacion h1 span {
+  color: var(--principal-claro);
+  display: block;
+}
+
+.cargo {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--texto-suave);
+  margin: 14px 0 12px;
+}
+
+.descripcion {
+  color: var(--texto-suave);
+  font-size: 15px;
+  max-width: 460px;
+}
+
+.botones {
+  display: flex;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.boton {
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  border: 1px solid var(--principal);
+}
+
+.boton-lleno {
+  background-color: var(--principal);
+  color: white;
+}
+
+.boton-lleno:hover {
+  background-color: var(--principal-claro);
+}
+
+.boton-borde {
+  background-color: transparent;
+  color: white;
+}
+
+.boton-borde:hover {
+  background-color: var(--principal);
+}
+
+/* Foto redonda con brillo */
+.foto-perfil {
+  width: 330px;
+  height: 330px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--principal-claro);
+  box-shadow: 0 0 40px rgba(99, 102, 241, 0.55);
+  flex-shrink: 0;
+}
+
+/* ---------- TÍTULOS DE SECCIÓN ---------- */
+.titulo-seccion {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.titulo-seccion .icono {
+  color: var(--principal-claro);
+  margin-right: 8px;
+}
+
+/* ---------- TARJETAS DE PROYECTO ---------- */
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.tarjeta {
+  display: block;
+  background-color: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 10px 10px 16px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.tarjeta:hover {
+  border-color: var(--principal-claro);
+  transform: translateY(-4px);
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.tarjeta h3 {
+  font-size: 18px;
+  margin: 14px 6px 6px;
+}
+
+.tarjeta p {
+  color: var(--texto-suave);
+  font-size: 14px;
+  margin: 0 6px 12px;
+}
+
+/* Etiquetas HTML / CSS / JS */
+.etiquetas {
+  display: flex;
+  gap: 8px;
+  margin: 0 6px;
+}
+
+.etiqueta {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 4px;
+  border: 1px solid;
+}
+
+.html { color: #f97316; border-color: #f97316; background: rgba(249, 115, 22, 0.12); }
+.css  { color: #3b82f6; border-color: #3b82f6; background: rgba(59, 130, 246, 0.12); }
+.tw  { color: #06b6d4; border-color: #06b6d4; background: rgba(6, 182, 212, 0.12); }
+.bs  { color: #a855f7; border-color: #a855f7; background: rgba(168, 85, 247, 0.12); }
+.js   { color: #eab308; border-color: #eab308; background: rgba(234, 179, 8, 0.12); }
+
+/* ---------- SECCIONES GENERALES ---------- */
+.seccion {
+  padding: 30px 0 50px;
+}
+
+/* La sección de habilidades va vacía: solo le damos espacio */
+.habilidades-vacia {
+  min-height: 200px;
+}
+
+/* ---------- PÁGINA DE CONTACTO ---------- */
+.formulario {
+  max-width: 560px;
+  background-color: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.formulario label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.formulario input,
+.formulario textarea {
+  width: 100%;
+  background-color: var(--fondo);
+  color: white;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 15px;
+  font-family: inherit;
+  margin-bottom: 18px;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+  outline: none;
+  border-color: var(--principal-claro);
+}
+
+.formulario textarea {
+  height: 130px;
+  resize: vertical;
+}
+
+.formulario button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.datos-contacto {
+  margin-bottom: 24px;
+  color: var(--texto-suave);
+}
+
+.datos-contacto p {
+  margin-bottom: 6px;
+}
+
+/* ---------- PIE DE PÁGINA ---------- */
+.pie {
+  border-top: 1px solid var(--borde);
+  padding: 20px 0;
+  text-align: center;
+  color: var(--texto-suave);
+  font-size: 13px;
+}
+
+/* ---------- CELULAR / PANTALLAS PEQUEÑAS ---------- */
+@media (max-width: 800px) {
+  .menu { display: none; }
+
+  .presentacion .contenedor {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .presentacion h1 { font-size: 40px; }
+  .botones { justify-content: center; }
+  .foto-perfil { width: 240px; height: 240px; }
+  .rejilla { grid-template-columns: 1fr; }
+}

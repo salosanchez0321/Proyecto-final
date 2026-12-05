@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prácticas de Flexbox y CSS Grid</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <span class="logo">🌿 EcoVida</span>
+        <ul class="menu">
+            <li><a href="#" class="activo">Inicio</a></li>
+            <li><a href="#">Artículos</a></li>
+            <li><a href="#">Categorías</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+        <a href="#" class="boton boton-pequeno">Suscríbete</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-texto">
+            <span class="etiqueta-hero">Blog de vida sostenible</span>
+            <h1>Pequeños cambios,<br> un planeta mejor</h1>
+            <p>Guías prácticas para reducir tu huella ecológica sin<br> complicarte la vida. Cada semana, un nuevo hábito verde.</p>
+            <a href="#" class="boton">Leer el artículo destacado →</a>
+        </div>
+        <img class="hero-imagen" src="https://img.magnific.com/foto-gratis/arte-digital-planeta-tierra_23-2151064526.jpg?semt=ais_hybrid&w=740&q=80" alt="Planeta Tierra">
+    </section>
+
+    <section class="categorias">
+        <a href="#">♻️ Reciclaje</a>
+        <a href="#">🥑 Alimentación</a>
+        <a href="#">💧 Consumo responsable</a>
+        <a href="#">🚲 Movilidad</a>
+        <a href="#">🏡 Hogar</a>
+    </section>
+
+    <section class="articulos">
+        <h2>Últimos artículos</h2>
+
+        <div class="grid-articulos">
+            <article class="tarjeta">
+                <img class="tarjeta-imagen" src="https://media.istockphoto.com/id/479440915/es/foto/abono-con-composted-tierra.jpg?s=612x612&w=0&k=20&c=jK6P_XmKXKlvxuj9BJdTqonujwnvSCHRP2mgjVQh0w0=" alt="Compostera casera">
+                <div class="tarjeta-cuerpo">
+                    <span class="etiqueta">Reciclaje</span>
+                    <h3>Cómo montar tu compostera casera en 5<br> pasos</h3>
+                    <p>Convierte los restos de cocina en abono natural para tus<br> plantas...</p>
+                    <small>Por Ana Ruiz · 6 min de lectura</small>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img class="tarjeta-imagen" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTXvIl_H1ulEGZidYxfIcfU7W27S5nrIHLLvFNp3GCuT0xSUbkP9YeWZ8&s=10">
+                <div class="tarjeta-cuerpo">
+                    <span class="etiqueta">Consumo</span>
+                    <h3>Compra a granel: la guía definitiva para<br> empezar</h3>
+                    <p>Dónde comprar, qué envases usar y cuánto dinero te<br> ahorras...</p>
+                    <small>Por Marco López · 8 min</small>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img class="tarjeta-imagen" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFTbqjAGTpzaE8QmZ-GoCaDy9zBh0WF3L48-H8dag-2vdMlzr3sGQNIZiN&s=10" alt="Ahorro de luz">
+                <div class="tarjeta-cuerpo">
+                    <span class="etiqueta">Hogar</span>
+                    <h3>Reduce tu factura de luz con estos 7 trucos</h3>
+                    <p>Ahorra hasta un 30 % mensual con cambios muy sencillos...</p>
+                    <small>Por Lucía Fernández · 5 min</small>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img class="tarjeta-imagen" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTTOpsjL7v3u34BelP0Nu8vSibRfIp7AJJ6CEgRPnxV7Dwd0TeY50jn5k&s=10" alt="Bicicleta urbana">
+                <div class="tarjeta-cuerpo">
+                    <span class="etiqueta">Movilidad</span>
+                    <h3>Bicicleta urbana: todo lo que necesitas saber</h3>
+                    <p>Rutas seguras, mantenimiento básico y accesorios<br> esenciales...</p>
+                    <small>Por Diego Soto · 10 min</small>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img class="tarjeta-imagen" src="https://hips.hearstapps.com/hmg-prod/images/ensalada-de-manzana-elle-gourmet-2-6791088a9fb32.jpg?crop=1.00xw:0.701xh;0,0.279xh&resize=1200:*" alt="Recetas sin carne">
+                <div class="tarjeta-cuerpo">
+                    <span class="etiqueta">Alimentación</span>
+                    <h3>Lunes sin carne: recetas fáciles para toda la<br> familia</h3>
+                    <p>Platos deliciosos que no echarán de menos ningún<br> ingrediente...</p>
+                    <small>Por Ana Ruiz · 7 min</small>
+                </div>
+            </article>
+
+            <article class="tarjeta">
+                <img class="tarjeta-imagen" src="https://media.istockphoto.com/id/1367890204/es/foto/jardiner%C3%ADa-en-el-patio-trasero.jpg?s=612x612&w=0&k=20&c=jPmNNR1SIIhM-k8vrnixpSP0m-5sfAn2qFMEfSp0w_w=" alt="Riego inteligente">
+                <div class="tarjeta-cuerpo">
+                    <span class="etiqueta">Hogar</span>
+                    <h3>Riego inteligente: cuida tus plantas<br> gastando menos agua</h3>
+                    <p>Sistemas caseros y horarios perfectos para cada temporada...</p>
+                    <small>Por Lucía Fernández · 4 min</small>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <div class="pagina">
+
+        <main class="articulo">
+            <p class="migas"><a href="#">Inicio</a> › <a href="#">Artículos</a> › Reciclaje</p>
+
+            <span class="etiqueta">♻️ Reciclaje</span>
+            <h1>Cómo montar tu compostera casera en 5 pasos</h1>
+
+            <div class="autor">
+                <span class="avatar">AR</span>
+                <div>
+                    <strong>Ana Ruiz</strong>
+                    <small>Actualizado el 28 de octubre de 2026 · 6 min de lectura</small>
+                </div>
+            </div>
+
+            <img class="imagen-principal" src="https://img.magnific.com/foto-gratis/maceta-joven-monstera-hojas-profundos-cortes-cubierta-gotas-agua-ser-rociada-liana-tropical-sobre-fondo-oscuro-ideal-cultivo-plantas-tropicales-hogar-o-oficina_166373-9133.jpg?semt=ais_hybrid&w=740&q=80" alt="Compostera casera">
+
+            <p>Compostar en casa es mucho más fácil de lo que parece. Con un contenedor adecuado y unos hábitos básicos puedes convertir los restos de cocina en un abono natural excelente para tus plantas, mientras reduces la basura orgánica que va al vertedero hasta en un 40 %.</p>
+
+            <h2 id="paso1">1. Elige el contenedor</h2>
+            <p>Puedes usar una cubeta con tapa, un cajón de madera o comprar una compostera cerrada. Lo importante es que tenga buena ventilación: agujeros laterales y una base que deje pasar el aire.</p>
+
+            <blockquote>«La regla de oro del compost: cada vez que añades restos frescos, cúbrelos con material seco como hojas o cartón troceado.»</blockquote>
+
+            <h2 id="paso2">2. Equilibra verdes y marrones</h2>
+            <p>El compost necesita dos tipos de material: los <strong>verdes</strong> (restos de frutas, verduras, posos de café) aportan nitrógeno, y los <strong>marrones</strong> (hojas secas, cartón, serrín) aportan carbono. Procura mantener una proporción aproximada de 2 a 1.</p>
+
+            <h2 id="paso3">3. Airea y controla la humedad</h2>
+            <p>Remueve la mezcla una o dos veces por semana con una pala o un palo. El compost ideal tiene la humedad de una esponja escurrida: si chorrea agua al apretarlo, añade más material seco.</p>
+
+            <div class="tags">
+                <span>#compost</span>
+                <span>#reciclaje</span>
+                <span>#huertoencasa</span>
+                <span>#cerorresiduo</span>
+            </div>
+
+            <h3 class="titulo-relacionados">Artículos relacionados</h3>
+            <div class="relacionados">
+                <article class="mini-tarjeta">
+                    <img src="https://media.istockphoto.com/id/1987499256/es/foto/ensalada-en-cuenco-negro-sobre-fondo-oscuro.jpg?s=612x612&w=0&k=20&c=7BwR9DKvLJ562XbZEcs2rx5qOkPCglZf7u37xyqLSYk=" alt="Lunes sin carne">
+                    <div class="mini-cuerpo">
+                        <strong>Lunes sin carne: recetas fáciles</strong>
+                        <small>Por Ana Ruiz · 7 min</small>
+                    </div>
+                </article>
+                <article class="mini-tarjeta">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEhF_Ya2Y-3s2RINyF_PEAwgCmJ9C_7YhhnONvwRwNY9Fg72I9gCzj-V7f&s=10" alt="Factura de luz">
+                    <div class="mini-cuerpo">
+                        <strong>Reduce tu factura de luz</strong>
+                        <small>Por Lucía Fernández · 5 min</small>
+                    </div>
+                </article>
+                <article class="mini-tarjeta">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvlCp_2AGQdK2A2En-n5k8J4vXR56dJyr8N4ic-pQCAl-xG14OyAWEvIY&s=10" alt="Bicicleta urbana">
+                    <div class="mini-cuerpo">
+                        <strong>Bicicleta urbana: guía básica</strong>
+                        <small>Por Diego Soto · 10 min</small>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+        <aside class="lateral">
+            <div class="caja">
+                <h4>📬 Newsletter</h4>
+                <p>Recibe un hábito verde cada lunes en tu correo.</p>
+                <input type="text" placeholder="tu@correo.com">
+                <a href="#" class="boton boton-ancho">Suscribirme</a>
+            </div>
+
+            <div class="caja">
+                <h4>📖 Contenido</h4>
+                <ol class="indice">
+                    <li><a href="#paso1">Elige el contenedor</a></li>
+                    <li><a href="#paso2">Equilibra verdes y marrones</a></li>
+                    <li><a href="#paso3">Airea y controla la humedad</a></li>
+                    <li><a href="#">Cuándo está listo</a></li>
+                </ol>
+            </div>
+
+            <div class="caja caja-oscura">
+                <h4>💡 Dato rápido</h4>
+                <p>1 kg de residuos orgánicos bien compostado evita emitir unos 2,5 kg de CO₂ a la atmósfera.</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer class="footer">
+        <div>
+            <h4>🌿 EcoVida</h4>
+            <p>Un blog para aprender a vivir mejor con menos.</p>
+        </div>
+        <div>
+            <h4>Secciones</h4>
+            <p>Reciclaje</p>
+            <p>Alimentación</p>
+            <p>Movilidad</p>
+        </div>
+        <div>
+            <h4>Síguenos</h4>
+            <p>Instagram</p>
+            <p>YouTube</p>
+            <p>Newsletter</p>
+        </div>
+    </footer>
+
+</body>
+</html>

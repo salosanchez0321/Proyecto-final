@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salomé López | Portafolio</title>
+  <link rel="stylesheet" href="syles.css">
+</head>
+<body>
+
+  <!-- ===== BARRA DE NAVEGACIÓN ===== -->
+  <header class="barra">
+    <div class="contenedor">
+      <a href="index.html" class="logo">S<span>L</span></a>
+
+      <ul class="menu">
+        <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="index.html#habilidades">Habilidades</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+
+      <a href="cv.pdf" download class="boton-cv">&#8681; CV</a>
+    </div>
+  </header>
+
+  <!-- ===== PRESENTACIÓN ===== -->
+  <section class="presentacion" id="sobre-mi">
+    <div class="contenedor">
+      <div class="presentacion-texto">
+        <h1>Hola, soy <span>Salomé López</span></h1>
+        <p class="cargo">Aprendiz de Desarrollo de Software</p>
+        <p class="descripcion">Estoy aprendiendo a crear páginas web con HTML, CSS, Bootstrap, Tailwind y JavaScript.</p>
+
+        <div class="botones">
+          <a href="proyectos.html" class="boton boton-lleno">Ver proyectos &rarr;</a>
+          <a href="contacto.html" class="boton boton-borde">Contactar &#9993;</a>
+        </div>
+      </div>
+
+      <img class="foto-perfil" src="images/foto-perfil.jpeg" alt="Foto de perfil">
+    </div>
+  </section>
+
+  <!-- ===== PROYECTOS DESTACADOS ===== -->
+  <section class="seccion">
+    <div class="contenedor">
+      <h2 class="titulo-seccion"><span class="icono">📁</span>Proyectos destacados</h2>
+      
+      <div class="rejilla">
+      <a class="tarjeta" href="P1/index.html" target="_blank" rel="noopener">
+        <img src="images/proyecto1.png" alt="Captura del proyecto 1">
+        <h3>Café Aroma</h3>
+        <p>Página de una cafetería con menú de productos, hecha con HTML y Tailwind CSS.</p>
+        <div class="etiquetas"><span class="etiqueta html">HTML</span><span class="etiqueta tw">Tailwind</span></div>
+      </a>
+      <a class="tarjeta" href="P2/index.html" target="_blank" rel="noopener">
+        <img src="images/proyecto2.png" alt="Captura del proyecto 2">
+        <h3>Como hacer tu compostera casera</h3>
+        <p>Pagina web sobre el cuidado del medio ambiente.</p>
+        <div class="etiquetas"><span class="etiqueta html">HTML</span><span class="etiqueta css">CSS</span></div>
+      </a>
+      <a class="tarjeta" href="P3/index.html" target="_blank" rel="noopener">
+        <img src="images/proyecto3.png" alt="Captura del proyecto 3">
+        <h3>Landing Bootstrap</h3>
+        <p>Landing page de una sola página para un negocio de comidas, con Bootstrap.</p>
+        <div class="etiquetas"><span class="etiqueta html">HTML</span><span class="etiqueta bs">Bootstrap</span></div>
+      </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HABILIDADES ===== -->
+  <section class="seccion" id="habilidades">
+    <div class="contenedor habilidades-vacia">
+    </div>
+  </section>
+
+  <footer class="pie">
+    <p>&copy; 2026 Salomé López | Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>

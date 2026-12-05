@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./src/output.css" rel="stylesheet">
+  <title>Cafe Aroma</title>
+</head>
+<body class="min-h-screen bg-white text-gray-800">
+
+<!------ Encabezado ------>
+  <header class="bg-white shadow-sm">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+      <span class="text-xl font-bold">☕ Cafe Aroma</span>
+      <nav class="flex gap-6 text-sm">
+        <a href="#" class="text-amber-600 border-b-2 border-amber-600 pb-1">Inicio</a>
+        <a href="#" class="hover:text-amber-600">Menu</a>
+        <a href="#" class="hover:text-amber-600">Nosotros</a>
+        <a href="#" class="hover:text-amber-600">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!------ Portada ------>
+  <section class="relative overflow-hidden bg-amber-50 h-64 md:h-72">
+    <img src="https://png.pngtree.com/thumb_back/fh260/background/20240715/pngtree-morning-coffee-with-beans-and-steam-image_16013137.jpg" alt="Taza de café" class="absolute right-0 top-0 h-full w-full md:w-1/2 object-cover">
+    <div class="absolute inset-0 bg-linear-to-r from-amber-50 from-45% via-amber-50/80 via-55% to-transparent"></div>
+    <div class="relative max-w-6xl mx-auto px-6 h-full flex items-center">
+      <div class="max-w-xl">
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight text-gray-900">El aroma que<br> despierta tus sentidos</h1>
+        <p class="text-base md:text-lg text-gray-700 mt-3">Cada taza está hecha con granos seleccionados y pasión<br> por el buen café. Ven y disfruta la experiencia.</p>
+        <a href="#" class="mt-4 inline-block bg-amber-600 hover:bg-amber-700 text-white font-semibold px-5 py-2 rounded-lg transition-colors">Ver nuestro menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!------ Productos ------>
+  <section class="max-w-6xl mx-auto px-6 py-10">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <div class="bg-white rounded-xl shadow-md overflow-hidden p-2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHlFFOiQHKc50R6sOcgxV-iwI1WaYt9cuwcSBcNiHSsVCg8M3euR4JDOjjoTfVrxp-6kom835wnss2QZToerkGIipQIizQFHmW_rtgGW8&s=10" alt="Espresso" class="w-full h-44 object-cover rounded-lg bg-amber-200">
+        <div class="p-3">
+          <h3 class="font-bold">Espresso</h3>
+          <p class="text-amber-600 font-bold mt-1">$1.50</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-md overflow-hidden p-2">
+        <img src="https://images.ctfassets.net/0e6jqcgsrcye/6Dnzkf1ylG7IxDRG9Ez1Ia/0db4f0be1ff6199ae89afa4a0ae26687/How_to_make_a_perfect_cappuccino_at_home.jpg" alt="Cappuccino" class="w-full h-44 object-cover rounded-lg bg-amber-200">
+        <div class="p-3">
+          <h3 class="font-bold">Cappuccino</h3>
+          <p class="text-amber-600 font-bold mt-1">$2.50</p>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-md overflow-hidden p-2">
+        <img src="https://www.nutella.com/int/sites/nutella20_int/files/2020-11/nutella-april-croissant-french-toast.jpg?t=1794484611" alt="Croissant" class="w-full h-44 object-cover rounded-lg bg-amber-200">
+        <div class="p-3">
+          <h3 class="font-bold">Croissant</h3>
+          <p class="text-amber-600 font-bold mt-1">$2.00</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!------ Pie de página ------>
+  <footer class="bg-[#3b2416] text-white">
+    <div class="max-w-6xl mx-auto px-6 py-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <div>
+        <p class="font-bold">☕ Cafe Aroma</p>
+        <p class="text-sm text-gray-300 mt-2">El lugar perfecto para los amantes del buen café.</p>
+      </div>
+
+      <div>
+        <p class="font-bold text-sm">Contáctanos</p>
+        <ul class="text-sm text-gray-300 mt-2 space-y-2">
+          <li>📍 Calle 123, Ciudad de México, México</li>
+          <li>📞 +52 55 1234 5678</li>
+          <li>✉️ hola@cafearoma.com</li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="font-bold text-sm">Síguenos</p>
+        <div class="flex gap-3 mt-2">
+          <a href="#" class="w-8 h-8 bg-white rounded-full flex items-center justify-center">👍</a>
+          <a href="#" class="w-8 h-8 bg-white rounded-full flex items-center justify-center">📷</a>
+          <a href="#" class="w-8 h-8 bg-white rounded-full flex items-center justify-center">🐦</a>
+        </div>
+      </div>
+
+    </div>
+    <div class="bg-black/30 text-center text-xs text-gray-300 py-3">
+      © 2024 Cafe Aroma. Todos los derechos reservados.
+    </div>
+  </footer>
+
+</body>
+</html>
